@@ -21,9 +21,7 @@ Everything you need to turn an iPad 7 / 8 / 9 screen into a Retina touchscreen m
 
 ## LCD adapter board
 
-iPad 7 / 8 / 9 screens use the same pinout as the iPad Air 1 / iPad 5, so there's no separate LCD adapter here — just grab [lcd-adapter](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor/tree/main/lcd-adapter) from the iPad Air 1 / iPad 5 repo. Any VER version in `lcd-adapter/` will work. Different VER versions support different mainboards, so once you pick a version, check that version's mainboard compatibility notes in the iPad Air 1 / iPad 5 repo's README and pick your mainboard from there — no need to repeat the list here.
-
-No firmware for the LCD adapter — it's all hardware.
+iPad 7 / 8 / 9 screens use the same pinout as the iPad Air 1 / iPad 5, so there's no separate LCD adapter here — just grab [lcd-adapter](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor/tree/main/lcd-adapter) from the iPad Air 1 / iPad 5 repo. Any VER version in `lcd-adapter/` will work. Different VER versions support different mainboards, so once you pick a version, check that version's mainboard compatibility notes in the iPad Air 1 / iPad 5 repo's README and pick your mainboard from there. For everything else about the LCD adapter, follow the iPad Air 1 / iPad 5 repo — no need to repeat it here.
 
 ## Touch adapter board
 
