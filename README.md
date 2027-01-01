@@ -7,7 +7,8 @@
 Everything you need to turn an iPad 7 / 8 / 9 screen into a Retina touchscreen monitor. Here's how the folders are laid out:
 
 - `photos/` — just photos of the finished monitor.
-- `touch-adapter/` is the stuff for making the touch adapter board (version history is tracked with Git tags, e.g. `TOUCH-VER260111`). Inside you'll find:
+- `changelog/`: update history, newest first.
+- `touch-adapter/` is the stuff for making the touch adapter board (current hardware version `ver260111`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `firmware/` — firmware for the touch chip (HEX file)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
@@ -27,11 +28,11 @@ iPad 7 / 8 / 9 screens use the same pinout as the iPad Air 1 / iPad 5, so there'
 
 Here's the version we have right now:
 
-- [TOUCH-VER260111](touch-adapter/) — looks like this:
+- Touch adapter `ver260111` (archived snapshot `TOUCH-VER260111`) — looks like this:
 
-![TOUCH-VER260111](touch-adapter/photos/photo-touch-ipad-ipad7-a2197-ver260111-01.JPG)
+![Touch adapter ver260111](touch-adapter/photos/photo-touch-ipad-ipad7-a2197-ver260111-01.JPG)
 
-Controllers that work with touch-adapter-VER260111:
+Controllers that work with the touch adapter `ver260111`:
 
 - [touch-controller-ch554](https://github.com/MakeCycle-lab/touch-controller-ch554)
 
@@ -63,8 +64,4 @@ Whether the display works comes down to link negotiation between the source and 
 
 ## Versions
 
-Version history is tracked with Git tags. Select a tag to download that release's full file set.
-
-| Tag | Changes |
-|---|---|
-| `TOUCH-VER260111` | First release of the touch adapter board |
+Current archived snapshot: `TOUCH-VER260111` (historical tag from before the naming switch, covering the full file set). Future updates use `UPDATE-yyMMdd`. See [changelog](changelog/) for the full update history.
