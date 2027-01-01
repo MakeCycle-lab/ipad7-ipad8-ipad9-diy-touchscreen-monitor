@@ -7,7 +7,7 @@
 Everything you need to turn an iPad 7 / 8 / 9 screen into a Retina touchscreen monitor. Here's how the folders are laid out:
 
 - `photos/` — just photos of the finished monitor.
-- `touch-adapter/` is the stuff for making the touch adapter board. VERXXXXXX is the version date. Inside you'll find:
+- `touch-adapter/` is the stuff for making the touch adapter board (version history is tracked with Git tags, e.g. `TOUCH-VER260111`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `firmware/` — firmware for the touch chip (HEX file)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
@@ -21,15 +21,15 @@ Everything you need to turn an iPad 7 / 8 / 9 screen into a Retina touchscreen m
 
 ## LCD adapter board
 
-iPad 7 / 8 / 9 screens use the same pinout as the iPad Air 1 / iPad 5, so there's no separate LCD adapter here — just grab [lcd-adapter](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor/tree/main/lcd-adapter) from the iPad Air 1 / iPad 5 repo, and any VER version in `lcd-adapter/` will work. Different VER versions support different mainboards, so check the LCD adapter and mainboard compatibility section in the [iPad Air 1 / iPad 5 repo README](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor/blob/main/README.md), then pick the lcd-adapter that fits your setup.
+iPad 7 / 8 / 9 screens use the same pinout as the iPad Air 1 / iPad 5, so there's no separate LCD adapter here — just grab [lcd-adapter](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor/tree/main/lcd-adapter) from the iPad Air 1 / iPad 5 repo, and check the LCD adapter and mainboard compatibility section in the [iPad Air 1 / iPad 5 repo README](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor/blob/main/README.md), then pick the lcd-adapter that fits your setup.
 
 ## Touch adapter board
 
 Here's the version we have right now:
 
-- [touch-adapter-VER260111](touch-adapter/VER260111/) — looks like this:
+- [TOUCH-VER260111](touch-adapter/) — looks like this:
 
-![touch-adapter-VER260111](touch-adapter/VER260111/photos/photo-touch-ipad-ipad7-a2197-ver260111-01.JPG)
+![TOUCH-VER260111](touch-adapter/photos/photo-touch-ipad-ipad7-a2197-ver260111-01.JPG)
 
 Controllers that work with touch-adapter-VER260111:
 
@@ -37,7 +37,7 @@ Controllers that work with touch-adapter-VER260111:
 
 The GT9110 chip on the touch adapter needs firmware for your specific touchscreen. Here's the drill:
 
-1. Find the firmware for your screen's touch adapter. It's under `touch-adapter/VERXXXXXX/firmware/` in the repo for your device — XXXXXX is the version date. For example, if you're using touch-adapter-VER260111, take `GT911_Update_A2197.hex` in `touch-adapter/VER260111/firmware/`.
+1. Find the firmware for your screen's touch adapter. It's under `touch-adapter/firmware/` in the repo for your device. For example, for the iPad 7 / 8 / 9 touch adapter, take `GT911_Update_A2197.hex` in `touch-adapter/firmware/`.
 2. The standalone touch controller that can flash the GT9110 is [touch-controller-ch554](https://github.com/MakeCycle-lab/touch-controller-ch554). The firmware flashing section further down in that repository explains how to flash the GT9110 firmware to the touch controller.
 
 Since a bunch of touch adapters use the same GT9110 chip and the same flashing method, we don't repeat the tool and steps in every device repo.
@@ -60,3 +60,11 @@ Whether the display works comes down to link negotiation between the source and 
 | Acer laptop | win11 | Iris Xe(i5‑1240P) | USB-C to DP | Yes | Yes |
 | N3450 motherboard | win10 | Intel HD Graphics 500 | USB-C to DP | Yes | Yes |
 | MacBook Air a2337 |  | Apple M1 GPU | USB-C to DP | Yes | No |
+
+## Versions
+
+Version history is tracked with Git tags. Select a tag to download that release's full file set.
+
+| Tag | Changes |
+|---|---|
+| `TOUCH-VER260111` | First release of the touch adapter board |
