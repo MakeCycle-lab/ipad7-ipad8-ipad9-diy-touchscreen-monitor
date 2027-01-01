@@ -28,7 +28,7 @@ iPad 7 / 8 / 9 screens use the same pinout as the iPad Air 1 / iPad 5, so there'
 
 Here's the version we have right now:
 
-- Touch adapter `ver260111` (archived snapshot `TOUCH-VER260111`) — looks like this:
+- Touch adapter `ver260111` — looks like this:
 
 ![Touch adapter ver260111](touch-adapter/photos/photo-touch-ipad-ipad7-a2197-ver260111-01.JPG)
 
@@ -64,4 +64,4 @@ Whether the display works comes down to link negotiation between the source and 
 
 ## Versions
 
-Current archived snapshot: `TOUCH-VER260111` (historical tag from before the naming switch, covering the full file set). Future updates use `UPDATE-yyMMdd`. See [changelog](changelog/) for the full update history.
+Current version: `RELEASE-270102`. See [changelog](changelog/) for the full update history.
